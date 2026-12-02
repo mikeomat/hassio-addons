@@ -1,3 +1,16 @@
+## [26.12.0] - 2026-12-01
+
+**Upstream Release:** [26.12.0](https://github.com/jhonderson/actual-http-api/releases/tag/26.12.0)
+
+- https://github.com/jhonderson/actual-http-api/pull/153: feat: apply a category's goal templates for a month, and preview the amount. Thanks @nowak-mariusz
+- https://github.com/jhonderson/actual-http-api/pull/156: feat: sign in to Actual with a session token instead of the password. Thanks @acolombo11
+- https://github.com/jhonderson/actual-http-api/pull/157: feat: close the Actual client after a period without requests. Thanks @nowak-mariusz
+
+**Full Changelog**: https://github.com/jhonderson/actual-http-api/compare/26.11.0...26.12.0
+
+---
+
+
 ## [26.11.0] - 2026-11-02
 
 **Upstream Release:** [26.11.0](https://github.com/jhonderson/actual-http-api/releases/tag/26.11.0)
