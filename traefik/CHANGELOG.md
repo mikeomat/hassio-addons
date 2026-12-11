@@ -1,3 +1,24 @@
+## [3.8.2] - 2026-12-10
+
+**Upstream Release:** [v3.8.2](https://github.com/traefik/traefik/releases/tag/v3.8.2)
+
+**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.8/migrate/v3/#v382).
+
+**Bug fixes:**
+- **[acme]** Bump github.com/go-acme/lego/v5 to v5.9.0 ([#14467](https://github.com/traefik/traefik/pull/14467) @ldez)
+- **[otel]** Use By unit for OpenTelemetry bytes metrics ([#14464](https://github.com/traefik/traefik/pull/14464) @rtribotte)
+- **[plugins]** Bump Go toolchain to go1.27.5 and yaegi/v2 to v2.0.2 ([#14496](https://github.com/traefik/traefik/pull/14496) @kevinpollet)
+- **[plugins]** Bump github.com/tetratelabs/wazero to v1.12.0 ([#14502](https://github.com/traefik/traefik/pull/14502) @ump45nose)
+- **[tls, service]** Add TLS options to servers transport ([#14468](https://github.com/traefik/traefik/pull/14468) @rtribotte)
+- **[tls, service]** Add TLS options to TCP servers transport ([#14504](https://github.com/traefik/traefik/pull/14504) @rtribotte)
+
+**Documentation:**
+- **[tls]** Document servers transport options affecting post-quantum key exchange ([#14462](https://github.com/traefik/traefik/pull/14462) @rtribotte)
+- Link the official Docker image in README ([#14480](https://github.com/traefik/traefik/pull/14480) @amazon7737)
+
+---
+
+
 ## [3.8.1] - 2026-12-07
 
 **Upstream Release:** [v3.8.1](https://github.com/traefik/traefik/releases/tag/v3.8.1)
