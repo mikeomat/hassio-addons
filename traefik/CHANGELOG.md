@@ -1,3 +1,36 @@
+## [3.8.3] - 2026-12-17
+
+**Upstream Release:** [v3.8.3](https://github.com/traefik/traefik/releases/tag/v3.8.3)
+
+**Important:** Please read the [migration guide](https://doc.traefik.io/traefik/v3.8/migrate/v3/#v383).
+
+**CVE fixed:**
+- Advisory [GHSA-7vpc-68c2-vjw4](https://github.com/traefik/traefik/security/advisories/GHSA-7vpc-68c2-vjw4)
+- Advisory [GHSA-h7j7-gm2j-mq6j](https://github.com/traefik/traefik/security/advisories/GHSA-h7j7-gm2j-mq6j)
+- Advisory [GHSA-jh7r-pf92-7jp8](https://github.com/traefik/traefik/security/advisories/GHSA-jh7r-pf92-7jp8)
+
+**Bug fixes:**
+- **[accesslogs]** Add TLSCurve access log field ([#12714](https://github.com/traefik/traefik/pull/12714) @jacobsee)
+- **[acme]** Bump github.com/go-acme/lego/v5 to v5.10.0 ([#14510](https://github.com/traefik/traefik/pull/14510) @ldez)
+- **[acme]** Bump github.com/go-acme/lego/v5 to v5.10.1 ([#14519](https://github.com/traefik/traefik/pull/14519) @ldez)
+- **[acme]** Bump github.com/go-acme/lego/v5 to v5.10.3 ([#14537](https://github.com/traefik/traefik/pull/14537) @ldez)
+- **[acme]** Bump github.com/go-acme/lego/v5 to v5.10.3 ([#14549](https://github.com/traefik/traefik/pull/14549) @rtribotte)
+- **[docker]** Bump github.com/docker/cli to v29.10.2 ([#14514](https://github.com/traefik/traefik/pull/14514) @jnoordsij)
+- **[k8s/gatewayapi]** Support TLS options on Gateway listeners ([#14539](https://github.com/traefik/traefik/pull/14539) @rtribotte)
+- **[logs, middleware, tcp]** Change log level from ERROR to DEBUG for rejected IPs in TCP IPAllowList ([#13586](https://github.com/traefik/traefik/pull/13586) @craftydomops)
+- **[metrics, otel]** Use s unit for the OpenTelemetry last config reload success gauge ([#14545](https://github.com/traefik/traefik/pull/14545) @kpdagrt22)
+- **[middleware]** Avoid per-token allocations when parsing Accept-Encoding ([#14414](https://github.com/traefik/traefik/pull/14414) @youkoulayley)
+- **[middleware, k8s/ingress-nginx]** Derive the ingress-nginx auth identity headers from the request ([#14367](https://github.com/traefik/traefik/pull/14367) @youkoulayley)
+- **[tls, k8s/gatewayapi]** Support TLS options on BackendTLSPolicy ([#14532](https://github.com/traefik/traefik/pull/14532) @rtribotte)
+- **[tls, server, tcp]** Apply the entryPoint readTimeout to the TLS handshake of TCP routers ([#14431](https://github.com/traefik/traefik/pull/14431) @rtribotte)
+- **[webui]** Bump webui dependencies ([#14518](https://github.com/traefik/traefik/pull/14518) @gndz07)
+
+**Documentation:**
+- **[tls]** Test and document ML-DSA certificates with mutual TLS ([#14102](https://github.com/traefik/traefik/pull/14102) @Enucatl)
+
+---
+
+
 ## [3.8.2] - 2026-12-10
 
 **Upstream Release:** [v3.8.2](https://github.com/traefik/traefik/releases/tag/v3.8.2)

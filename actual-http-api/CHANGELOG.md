@@ -1,3 +1,37 @@
+## [26.12.1] - 2026-12-17
+
+**Upstream Release:** [26.12.1](https://github.com/jhonderson/actual-http-api/releases/tag/26.12.1)
+
+**Please upgrade.** This release fixes an authentication bypass
+([GHSA-2g58-j3cv-r8qx](https://github.com/jhonderson/actual-http-api/security/advisories/GHSA-2g58-j3cv-r8qx)).
+
+### Impact
+In versions before 26.12.1, these endpoints could be read without an API key:
+
+- `GET /v1/budgets` (budget names, sync IDs, owner/user IDs)
+- `GET /v1/actualhttpapiversion` (server version)
+
+### Changes
+- All `/v1` routes now require the `x-api-key` header in production.
+- API keys are now compared in constant time.
+
+### Action needed
+- Upgrade to 26.12.1.
+- Add `x-api-key` to any health checks or monitors that call these endpoints.
+- Unknown `/v1` paths without a valid key now return 403 instead of 404.
+
+### What's Changed
+* chore: bump js-yaml from 5.5.0 to 5.5.1 by @dependabot[bot] in https://github.com/jhonderson/actual-http-api/pull/158
+* chore: bump js-yaml from 5.5.1 to 5.6.0 by @dependabot[bot] in https://github.com/jhonderson/actual-http-api/pull/159
+* https://github.com/jhonderson/actual-http-api/commit/4229c1c15b5976634fd716eaeace91164ef450d4, thanks @kstimp 
+
+**Full Changelog**: https://github.com/jhonderson/actual-http-api/compare/26.12.0...26.12.1
+
+Thanks to @kstimp for reporting this issue and contributing the fix.
+
+---
+
+
 ## [26.12.0] - 2026-12-01
 
 **Upstream Release:** [26.12.0](https://github.com/jhonderson/actual-http-api/releases/tag/26.12.0)
